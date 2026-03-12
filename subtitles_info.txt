@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] Inside Job S01E16 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: English [SDH]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/02d37e35910dec13fe8f81293de28365.ass
+Filename: e06f2f98f1bdbf4a_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi (Latin) [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/3fa0db0827550fd25eaa0b47831e9e57.ass
+Filename: acd7f7e2412b766b_hin_1.ass
+
+--------------------------------------------------------------------------------
+

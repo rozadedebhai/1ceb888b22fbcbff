@@ -1,0 +1,563 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.26,0:00:08.97,Default,,0,0,0,,A NETFLIX SERIES
+Dialogue: 0,0:00:09.42,0:00:11.46,Default,,0,0,0,,[romantic music plays]
+Dialogue: 0,0:00:15.01,0:00:18.51,Default,,0,0,0,,Did you know October\Nwas Medical Ultrasound Awareness Month?
+Dialogue: 0,0:00:18.59,0:00:19.92,Default,,0,0,0,,This is awesome.
+Dialogue: 0,0:00:20.01,0:00:21.47,Default,,0,0,0,,Why? Do you need one?
+Dialogue: 0,0:00:21.55,0:00:23.72,Default,,0,0,0,,No, we've reached the point\Nin our relationship
+Dialogue: 0,0:00:23.80,0:00:25.80,Default,,0,0,0,,where we don't have to have sex\Nall the time.
+Dialogue: 0,0:00:25.88,0:00:29.55,Default,,0,0,0,,We can just lay in bed,\Nshare amazingly boring factoids.
+Dialogue: 0,0:00:29.63,0:00:32.84,Default,,0,0,0,,Whoa, this is awesome.\NI kind of wanna have sex now.
+Dialogue: 0,0:00:32.92,0:00:33.84,Default,,0,0,0,,Oh God, yes.
+Dialogue: 0,0:00:33.92,0:00:35.71,Default,,0,0,0,,-Guten abend.\N-[both yell]
+Dialogue: 0,0:00:35.80,0:00:39.18,Default,,0,0,0,,{\i1}Staedtler, the Illuminati requires{\i0}\N{\i1}your services. {\i0}
+Dialogue: 0,0:00:39.80,0:00:41.09,Default,,0,0,0,,{\i1}Why are you shirtless?{\i0}
+Dialogue: 0,0:00:41.17,0:00:44.25,Default,,0,0,0,,Uh, just sacrificing some virgin, sir.
+Dialogue: 0,0:00:44.34,0:00:46.30,Default,,0,0,0,,{\i1}You mean sacrificing yourself?{\i0}
+Dialogue: 0,0:00:46.38,0:00:48.26,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:00:48.34,0:00:49.38,Default,,0,0,0,,{\i1}Up top. {\i0}
+Dialogue: 0,0:00:49.46,0:00:50.34,Default,,0,0,0,,{\i1}Oh. {\i0}
+Dialogue: 0,0:00:50.42,0:00:54.88,Default,,0,0,0,,{\i1}Anyway, tourists spotted Princess Di{\i0}\N{\i1}playing spikeball on her private island. {\i0}
+Dialogue: 0,0:00:54.96,0:00:57.38,Default,,0,0,0,,{\i1}We need you to erase those memories. {\i0}\N{\i1}Chop-chop. {\i0}
+Dialogue: 0,0:00:57.46,0:01:00.92,Default,,0,0,0,,{\i1}Beyoncé doesn't say hi, by the way. Bye. {\i0}
+Dialogue: 0,0:01:01.01,0:01:04.34,Default,,0,0,0,,[sighs] God, I hate\Nworking for the Illuminati.
+Dialogue: 0,0:01:04.42,0:01:08.17,Default,,0,0,0,,The mind erasing, the lies,\Nmy asshole co-workers.
+Dialogue: 0,0:01:08.26,0:01:10.14,Default,,0,0,0,,I should just get a regular job.
+Dialogue: 0,0:01:10.21,0:01:11.09,Default,,0,0,0,,Doing what?
+Dialogue: 0,0:01:11.17,0:01:13.46,Default,,0,0,0,,I don't know. Repairing old boats?
+Dialogue: 0,0:01:13.55,0:01:16.55,Default,,0,0,0,,I could fix up a schooner\Nand we could sail to the Caribbean.
+Dialogue: 0,0:01:16.63,0:01:18.17,Default,,0,0,0,,A schooner's a boat, right?
+Dialogue: 0,0:01:18.26,0:01:20.97,Default,,0,0,0,,Bitching about our shadow world jobs\Nis how we got together.
+Dialogue: 0,0:01:21.05,0:01:22.84,Default,,0,0,0,,What are we gonna talk about if you quit?
+Dialogue: 0,0:01:22.92,0:01:25.46,Default,,0,0,0,,Reagan, we have lots of other stuff\Nto talk about.
+Dialogue: 0,0:01:27.46,0:01:29.09,Default,,0,0,0,,Hey, you should work at Cognito!
+Dialogue: 0,0:01:29.17,0:01:31.84,Default,,0,0,0,,What? The Illuminati's archrival?
+Dialogue: 0,0:01:31.92,0:01:34.13,Default,,0,0,0,,Uh, yes! We work great together,
+Dialogue: 0,0:01:34.21,0:01:36.79,Default,,0,0,0,,I promise you'll never\Nhave to erase minds again,
+Dialogue: 0,0:01:36.88,0:01:38.38,Default,,0,0,0,,and my team is the best.
+Dialogue: 0,0:01:38.46,0:01:39.50,Default,,0,0,0,,You'll fit right in.
+Dialogue: 0,0:01:39.59,0:01:43.47,Default,,0,0,0,,Oh, come on. You know\Nmy John Cusack damaged outsider vibe
+Dialogue: 0,0:01:43.55,0:01:45.68,Default,,0,0,0,,doesn't make the best first impressions.
+Dialogue: 0,0:01:45.76,0:01:47.68,Default,,0,0,0,,I'm a fourth impression kind of guy.
+Dialogue: 0,0:01:47.76,0:01:50.01,Default,,0,0,0,,Ooh, what if I introduced you\Nto Brett first?
+Dialogue: 0,0:01:50.09,0:01:52.97,Default,,0,0,0,,He will sell you on Cognito.\NHe is a great pitchman.
+Dialogue: 0,0:01:53.05,0:01:55.43,Default,,0,0,0,,He once convinced the whole office\Nto sell Herbalife,
+Dialogue: 0,0:01:55.51,0:01:58.68,Default,,0,0,0,,even though we all knew we invented\Nthat pyramid scheme to fund the CIA.
+Dialogue: 0,0:01:58.76,0:02:00.51,Default,,0,0,0,,All right, I'll give it a shot.
+Dialogue: 0,0:02:00.59,0:02:03.51,Default,,0,0,0,,Brett, it's Reagan. How would you like\Nto finally meet my boyfriend?
+Dialogue: 0,0:02:03.59,0:02:06.01,Default,,0,0,0,,[Brett gasps] {\i1}Reagan's letting me{\i0}\N{\i1}into her personal life?{\i0}
+Dialogue: 0,0:02:06.09,0:02:07.34,Default,,0,0,0,,[Brett screams]
+Dialogue: 0,0:02:07.42,0:02:09.34,Default,,0,0,0,,-[glass smashes]\N-He said yes.
+Dialogue: 0,0:02:09.42,0:02:11.25,Default,,0,0,0,,[upbeat music plays]
+Dialogue: 0,0:02:34.84,0:02:37.47,Default,,0,0,0,,This place is like if the Illuminati\Nwas a strip mall.
+Dialogue: 0,0:02:41.76,0:02:46.89,Default,,0,0,0,,{\an8}Cool. Fall Harvest Fluoride.\NChocolate Chip Cure For Cancer?
+Dialogue: 0,0:02:46.96,0:02:50.63,Default,,0,0,0,,Man, they still have Four Loko?\NAnd Five Loko?
+Dialogue: 0,0:02:50.71,0:02:52.50,Default,,0,0,0,,The fifth Loko is time.
+Dialogue: 0,0:02:53.38,0:02:55.63,Default,,0,0,0,,Reags! And man of Reags!
+Dialogue: 0,0:02:55.71,0:02:58.79,Default,,0,0,0,,Psyched to meet my BFF's BF L-M-N-O-P.
+Dialogue: 0,0:02:58.88,0:03:02.76,Default,,0,0,0,,Sorry. When I get excited\NI just start saying letters. [laughs] W!
+Dialogue: 0,0:03:02.84,0:03:06.34,Default,,0,0,0,,Brett, this is Ron Staedtler.\NStaedtler, this is Brett Hand.
+Dialogue: 0,0:03:06.42,0:03:07.55,Default,,0,0,0,,Nice to meet you, man.
+Dialogue: 0,0:03:07.63,0:03:08.67,Default,,0,0,0,,-Oh. Oh, oh.\N-Okay.
+Dialogue: 0,0:03:08.76,0:03:10.30,Default,,0,0,0,,-Okay. Sorry.\N-Oops.
+Dialogue: 0,0:03:10.38,0:03:12.13,Default,,0,0,0,,-Agh!\N-Oh. No worries.
+Dialogue: 0,0:03:12.67,0:03:15.30,Default,,0,0,0,,-Ow!\N-Drinking will help this.
+Dialogue: 0,0:03:16.34,0:03:19.67,Default,,0,0,0,,The usual for this one,\Nand I'm pegging you as a vodka man.
+Dialogue: 0,0:03:19.76,0:03:20.93,Default,,0,0,0,,Whiskey neat for me.
+Dialogue: 0,0:03:21.01,0:03:23.43,Default,,0,0,0,,Right, and I will have a Natty light.
+Dialogue: 0,0:03:23.51,0:03:26.76,Default,,0,0,0,,[laughs] Good one.\NWhat, are they all out of Jägermeister?
+Dialogue: 0,0:03:26.84,0:03:29.84,Default,,0,0,0,,[gasps] Do you wanna do Jägerbombs?\NI'm down to clown.
+Dialogue: 0,0:03:29.92,0:03:31.59,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:03:31.67,0:03:36.09,Default,,0,0,0,,I love douche humor too.\NI've listened to every Dane Cook album.
+Dialogue: 0,0:03:36.17,0:03:37.80,Default,,0,0,0,,-Sincerely.\N-Ironically.
+Dialogue: 0,0:03:38.42,0:03:39.55,Default,,0,0,0,,Uh… Hm.
+Dialogue: 0,0:03:39.63,0:03:40.63,Default,,0,0,0,,[laughs awkwardly]
+Dialogue: 0,0:03:40.71,0:03:44.09,Default,,0,0,0,,Brett, tell Staedtler\Nwhy Cognito is such a great place to work.
+Dialogue: 0,0:03:44.17,0:03:49.05,Default,,0,0,0,,Um, yeah. [clears throat]\NLet me tell you why it's so Cog-neat-o.
+Dialogue: 0,0:03:49.13,0:03:51.80,Default,,0,0,0,,Wait, Brett, I want to apologize.
+Dialogue: 0,0:03:51.88,0:03:55.71,Default,,0,0,0,,We got off on the wrong foot.\NI would love if we could start over.
+Dialogue: 0,0:03:55.80,0:04:01.34,Default,,0,0,0,,Oh, phew. Yes. Be kind and… rewind.
+Dialogue: 0,0:04:01.42,0:04:03.13,Default,,0,0,0,,That sounds like a great idea.
+Dialogue: 0,0:04:03.21,0:04:05.88,Default,,0,0,0,,Great. And let's get some new music\Nup in here.
+Dialogue: 0,0:04:05.96,0:04:07.46,Default,,0,0,0,,Who picked this '90s shit?
+Dialogue: 0,0:04:07.55,0:04:11.43,Default,,0,0,0,,It's like someone put a 20 in the Jukebox\Nand pushed Counting Crows over and over.
+Dialogue: 0,0:04:11.51,0:04:12.89,Default,,0,0,0,,[inhales deeply]
+Dialogue: 0,0:04:12.96,0:04:18.21,Default,,0,0,0,,I listen to "Accidentally In Love"\Nfrom the {\i1}Shrek 2{\i0} soundtrack every day!
+Dialogue: 0,0:04:19.76,0:04:21.47,Default,,0,0,0,,I mean, great to meet you.
+Dialogue: 0,0:04:21.55,0:04:23.93,Default,,0,0,0,,-It's all right. We're joking.\N-Yeah, it's all good.
+Dialogue: 0,0:04:24.01,0:04:25.30,Default,,0,0,0,,Yeah, no. This is fun.
+Dialogue: 0,0:04:25.38,0:04:26.38,Default,,0,0,0,,[laughs awkwardly]
+Dialogue: 0,0:04:29.51,0:04:31.64,Default,,0,0,0,,-That went well.\N-That was a disaster.
+Dialogue: 0,0:04:31.71,0:04:36.21,Default,,0,0,0,,If one hour with Brett is that awkward,\Nthere's no way I'll fit in at Cognito.
+Dialogue: 0,0:04:36.30,0:04:39.26,Default,,0,0,0,,What? No! No-o-o-o!
+Dialogue: 0,0:04:39.34,0:04:41.92,Default,,0,0,0,,You and Brett are gonna love each other.
+Dialogue: 0,0:04:42.01,0:04:44.72,Default,,0,0,0,,Uh, don't count your crows\Nbefore they're hatched.
+Dialogue: 0,0:04:44.80,0:04:46.80,Default,,0,0,0,,I always ruin first impressions.
+Dialogue: 0,0:04:46.88,0:04:52.38,Default,,0,0,0,,You just need to get to know him better.\NYou two will have way more fun at our…
+Dialogue: 0,0:04:52.88,0:04:56.01,Default,,0,0,0,,Uh, annual Halloween party.
+Dialogue: 0,0:04:56.09,0:04:59.13,Default,,0,0,0,,Yeah, Cognito is known\Nfor our awesome Halloween party
+Dialogue: 0,0:04:59.21,0:05:02.21,Default,,0,0,0,,that we throw every single year.\NIt's legendary.
+Dialogue: 0,0:05:02.30,0:05:03.30,Default,,0,0,0,,That could be fun.
+Dialogue: 0,0:05:03.96,0:05:07.88,Default,,0,0,0,,We're throwing the first ever Cognito\NHalloween party. Attendance is mandatory.
+Dialogue: 0,0:05:07.96,0:05:11.04,Default,,0,0,0,,But every Halloween,\Nmy kids and I watch scary movies.
+Dialogue: 0,0:05:11.13,0:05:15.71,Default,,0,0,0,,The entire Michael Moore catalog.\N[shudders]
+Dialogue: 0,0:05:15.80,0:05:17.30,Default,,0,0,0,,I won't be attending.
+Dialogue: 0,0:05:17.38,0:05:19.92,Default,,0,0,0,,Parties are just primitive\Nhuman mating rituals.
+Dialogue: 0,0:05:20.01,0:05:23.22,Default,,0,0,0,,[scoffs] Like I'd want to spend an evening\Nlicking any of your mouths
+Dialogue: 0,0:05:23.30,0:05:25.30,Default,,0,0,0,,to find a compatible immune system.
+Dialogue: 0,0:05:25.38,0:05:26.42,Default,,0,0,0,,Devastating.
+Dialogue: 0,0:05:26.51,0:05:28.26,Default,,0,0,0,,J. R. , when you were running things,
+Dialogue: 0,0:05:28.34,0:05:30.51,Default,,0,0,0,,what was our normal budget\Nfor office parties?
+Dialogue: 0,0:05:30.59,0:05:33.76,Default,,0,0,0,,You mean the real ones\Nor the ones you guys were invited to?
+Dialogue: 0,0:05:33.84,0:05:36.05,Default,,0,0,0,,I'm thinking a hundred grand to start.
+Dialogue: 0,0:05:36.13,0:05:37.67,Default,,0,0,0,,-Sounds good!\N-[Myc] Make it rain, girl.
+Dialogue: 0,0:05:37.76,0:05:39.01,Default,,0,0,0,,[Glenn] I'm going to that party.
+Dialogue: 0,0:05:39.09,0:05:42.76,Default,,0,0,0,,Dad? You ruined my childhood. You want\Nto make it up to me by funding this party?
+Dialogue: 0,0:05:42.84,0:05:45.30,Default,,0,0,0,,{\i1}Sure. Much like your childhood, {\i0}\N{\i1}I won't be there. {\i0}
+Dialogue: 0,0:05:45.38,0:05:48.05,Default,,0,0,0,,{\i1}I have a hot date with your mom{\i0}\N{\i1}thanks to the N. E. E. D. Y Act. {\i0}
+Dialogue: 0,0:05:48.13,0:05:49.17,Default,,0,0,0,,{\i1}I'm gonna re-seduce her{\i0}
+Dialogue: 0,0:05:49.26,0:05:52.34,Default,,0,0,0,,{\i1}and fill the void inside me{\i0}\N{\i1}by filling the void inside her--{\i0}
+Dialogue: 0,0:05:52.42,0:05:56.42,Default,,0,0,0,,Brett, the reason I'm throwing this party\Nis to sell Staedtler on Cognito.
+Dialogue: 0,0:05:56.51,0:06:00.05,Default,,0,0,0,,I want to wow him with how awesome\Nit would be to work here with all of us.
+Dialogue: 0,0:06:00.13,0:06:01.88,Default,,0,0,0,,Oh, Staedtler's coming.
+Dialogue: 0,0:06:01.96,0:06:03.75,Default,,0,0,0,,Oh, I love that… Love that guy.
+Dialogue: 0,0:06:03.84,0:06:05.88,Default,,0,0,0,,I'm worried that if he leaves\Nthe shadow world
+Dialogue: 0,0:06:05.96,0:06:07.42,Default,,0,0,0,,our relationship will not survive.
+Dialogue: 0,0:06:07.51,0:06:12.14,Default,,0,0,0,,I need him to have fun at this party,\Nand you're the king of fun.
+Dialogue: 0,0:06:12.71,0:06:13.96,Default,,0,0,0,,Anything for you.
+Dialogue: 0,0:06:14.05,0:06:15.13,Default,,0,0,0,,You're the best!
+Dialogue: 0,0:06:15.21,0:06:18.04,Default,,0,0,0,,So just as we get Staedtler\Nto peak party fun,
+Dialogue: 0,0:06:18.13,0:06:21.21,Default,,0,0,0,,I'm gonna whip out a job offer\Nand have him sign it with this.
+Dialogue: 0,0:06:23.42,0:06:25.38,Default,,0,0,0,,It doubles as a tranquilizer dart.
+Dialogue: 0,0:06:25.46,0:06:28.46,Default,,0,0,0,,-Agh!\N-Aw, such a sweet gift, Reags.
+Dialogue: 0,0:06:28.55,0:06:30.55,Default,,0,0,0,,SeaWorld, they found me.
+Dialogue: 0,0:06:30.63,0:06:31.46,Default,,0,0,0,,[Glenn groans]
+Dialogue: 0,0:06:33.01,0:06:34.47,Default,,0,0,0,,Courage wolf, hear me now.
+Dialogue: 0,0:06:34.55,0:06:37.76,Default,,0,0,0,,Friendship wolf has gone missing\Nand you have to find him!
+Dialogue: 0,0:06:37.84,0:06:39.30,Default,,0,0,0,,Now get him, boy! Get him!
+Dialogue: 0,0:06:40.71,0:06:43.84,Default,,0,0,0,,Where are you, friendship wolf? [cries]
+Dialogue: 0,0:06:46.30,0:06:48.55,Default,,0,0,0,,Man, you look nuts right now.
+Dialogue: 0,0:06:48.63,0:06:52.55,Default,,0,0,0,,Andre, I've literally never met a person\NI didn't like before until Staedtler,
+Dialogue: 0,0:06:52.63,0:06:55.46,Default,,0,0,0,,but for some reason,\NI don't vibe with him at all.
+Dialogue: 0,0:06:55.55,0:06:57.34,Default,,0,0,0,,I'm about to blow my brains out!
+Dialogue: 0,0:06:57.92,0:06:59.17,Default,,0,0,0,,Brett, this is the thing.
+Dialogue: 0,0:06:59.96,0:07:02.71,Default,,0,0,0,,[sighs] I didn't hear\Na word you said after Andre.
+Dialogue: 0,0:07:02.80,0:07:04.47,Default,,0,0,0,,I don't want to let Reagan down,
+Dialogue: 0,0:07:04.55,0:07:08.43,Default,,0,0,0,,but I can't bring party energy\Nto a guy I have zero chemistry with.
+Dialogue: 0,0:07:08.51,0:07:09.80,Default,,0,0,0,,Hey, man, I feel ya.
+Dialogue: 0,0:07:09.88,0:07:13.71,Default,,0,0,0,,But if there's two things I know about,\Nit's chemistry and chemistry.
+Dialogue: 0,0:07:14.21,0:07:15.54,Default,,0,0,0,,And chemistry.
+Dialogue: 0,0:07:17.26,0:07:18.59,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:07:18.67,0:07:20.05,Default,,0,0,0,,Just give me a sec.
+Dialogue: 0,0:07:20.13,0:07:23.92,Default,,0,0,0,,I was working on a friendship virus\Nto create world peace,
+Dialogue: 0,0:07:24.01,0:07:26.14,Default,,0,0,0,,but Raytheon paid me never to test it.
+Dialogue: 0,0:07:26.21,0:07:27.88,Default,,0,0,0,,I still have the samples right here.
+Dialogue: 0,0:07:28.38,0:07:29.88,Default,,0,0,0,,[microbe] Love you, bro.
+Dialogue: 0,0:07:29.96,0:07:32.50,Default,,0,0,0,,A love potion for friendship?
+Dialogue: 0,0:07:32.59,0:07:34.97,Default,,0,0,0,,I could customize it\Nto make you like Staedtler.
+Dialogue: 0,0:07:35.05,0:07:36.34,Default,,0,0,0,,Do it, man. Do it!
+Dialogue: 0,0:07:36.42,0:07:38.00,Default,,0,0,0,,If we had his DNA.
+Dialogue: 0,0:07:38.09,0:07:40.01,Default,,0,0,0,,But how would we get… [gasps]
+Dialogue: 0,0:07:40.59,0:07:42.22,Default,,0,0,0,,Bam! Ron's hair.
+Dialogue: 0,0:07:42.30,0:07:45.38,Default,,0,0,0,,God, you can tell\Nhe doesn't use any product at all.
+Dialogue: 0,0:07:45.46,0:07:47.04,Default,,0,0,0,,Does he care about appearances?
+Dialogue: 0,0:07:47.76,0:07:49.93,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:07:50.01,0:07:51.51,Default,,0,0,0,,You're almost back on top.
+Dialogue: 0,0:07:51.59,0:07:54.26,Default,,0,0,0,,Got your job, your company.\NNow all you need is…
+Dialogue: 0,0:07:54.96,0:07:58.71,Default,,0,0,0,,There she is. Ready to put the "date"\Nin government mandate?
+Dialogue: 0,0:07:58.80,0:08:02.30,Default,,0,0,0,,Save it, Rand. The Botox hides it,\Nbut I'm staring daggers at you.
+Dialogue: 0,0:08:02.38,0:08:04.09,Default,,0,0,0,,I'm a new man, Tamiko.
+Dialogue: 0,0:08:04.17,0:08:07.80,Default,,0,0,0,,I'm gonna wine and dine you\Nwith a night of whimsy and romance.
+Dialogue: 0,0:08:07.88,0:08:09.01,Default,,0,0,0,,If you'll just put this on.
+Dialogue: 0,0:08:09.09,0:08:10.05,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:08:10.13,0:08:12.13,Default,,0,0,0,,[groans] Fine, let's get this over with.
+Dialogue: 0,0:08:18.46,0:08:20.75,Default,,0,0,0,,[Mothman] Happy Halloween, Cognito!
+Dialogue: 0,0:08:20.84,0:08:25.55,Default,,0,0,0,,It's time for you monsters to mash…\Nyour genitals together!
+Dialogue: 0,0:08:25.63,0:08:28.84,Default,,0,0,0,,Tonight, HR stands for Horny Raving!
+Dialogue: 0,0:08:28.92,0:08:29.80,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:08:29.88,0:08:33.46,Default,,0,0,0,,Ah, it feels good\Nto pretend to be rich again.
+Dialogue: 0,0:08:33.55,0:08:37.43,Default,,0,0,0,,Can I upsell anyone on this sweet duplex\Non Baltic Avenue? [laughs]
+Dialogue: 0,0:08:37.51,0:08:40.84,Default,,0,0,0,,-Oh, let me guess. Cher-nobyl.\N-Duh.
+Dialogue: 0,0:08:40.92,0:08:42.38,Default,,0,0,0,,[Myc] Ahoy, bitches.
+Dialogue: 0,0:08:42.46,0:08:45.42,Default,,0,0,0,,Who's ready to shiver me timbers\Nto completion?
+Dialogue: 0,0:08:45.51,0:08:48.05,Default,,0,0,0,,Jack Sparrow? You gotta be kidding me.
+Dialogue: 0,0:08:48.13,0:08:49.42,Default,,0,0,0,,Avast, mateys!
+Dialogue: 0,0:08:49.51,0:08:53.39,Default,,0,0,0,,[Myc] Oh, what the Jerry Fuck-heimer.\NTake that costume off now!
+Dialogue: 0,0:08:53.46,0:08:57.79,Default,,0,0,0,,No way! I spent 5.99 on same-day shipping\Nfor these hair beads.
+Dialogue: 0,0:08:57.88,0:08:58.92,Default,,0,0,0,,I look roguish.
+Dialogue: 0,0:08:59.01,0:09:01.26,Default,,0,0,0,,[Myc] You look like a white girl\Nat Burning Man!
+Dialogue: 0,0:09:05.63,0:09:08.30,Default,,0,0,0,,I was going\Nfor more of a detached irony vibe.
+Dialogue: 0,0:09:08.38,0:09:11.84,Default,,0,0,0,,-Maybe I should change.\N-No, no, no. Everyone is gonna love you.
+Dialogue: 0,0:09:12.42,0:09:14.59,Default,,0,0,0,,Wow, these decorations are amazing.
+Dialogue: 0,0:09:18.88,0:09:22.38,Default,,0,0,0,,Um, yeah, that is definitely\Na Halloween decoration.
+Dialogue: 0,0:09:22.46,0:09:23.46,Default,,0,0,0,,Let's hit the bar.
+Dialogue: 0,0:09:24.17,0:09:25.75,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:09:26.76,0:09:28.68,Default,,0,0,0,,How's it going? Nice Minion costume.
+Dialogue: 0,0:09:28.76,0:09:29.80,Default,,0,0,0,,It's a hazmat suit,
+Dialogue: 0,0:09:29.88,0:09:32.13,Default,,0,0,0,,under which I'm wearing a Minion costume.
+Dialogue: 0,0:09:32.21,0:09:35.63,Default,,0,0,0,,This should make you love Staedtler\Nlike he was your own frat brother.
+Dialogue: 0,0:09:35.71,0:09:36.63,Default,,0,0,0,,Let's do this!
+Dialogue: 0,0:09:38.71,0:09:40.25,Default,,0,0,0,,Uh, your arm is fine.
+Dialogue: 0,0:09:40.34,0:09:41.17,Default,,0,0,0,,Oh.
+Dialogue: 0,0:09:44.21,0:09:46.21,Default,,0,0,0,,[microbes] Love you, bro! Love ya!
+Dialogue: 0,0:09:46.96,0:09:48.71,Default,,0,0,0,,Gigi, you remember Staedtler.
+Dialogue: 0,0:09:48.80,0:09:50.47,Default,,0,0,0,,How can I forget?
+Dialogue: 0,0:09:50.55,0:09:54.84,Default,,0,0,0,,Reagan doesn't have a lot of girlfriends,\Nso she tells me everything.
+Dialogue: 0,0:09:54.92,0:09:56.38,Default,,0,0,0,,Penis size.
+Dialogue: 0,0:09:56.46,0:09:57.96,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:09:58.46,0:10:01.88,Default,,0,0,0,,Hey-o! There's Ron, the R-man.
+Dialogue: 0,0:10:01.96,0:10:02.79,Default,,0,0,0,,Rated R.
+Dialogue: 0,0:10:02.88,0:10:03.96,Default,,0,0,0,,R. Kelly.
+Dialogue: 0,0:10:04.05,0:10:05.47,Default,,0,0,0,,Forget that last one.
+Dialogue: 0,0:10:05.55,0:10:08.80,Default,,0,0,0,,-Look, about the other night--\N-Say no more. All that awkwardness?
+Dialogue: 0,0:10:08.88,0:10:11.01,Default,,0,0,0,,Good thing tonight\NI'm Criss Angel Mindfreak
+Dialogue: 0,0:10:11.09,0:10:13.22,Default,,0,0,0,,'cause it, poof, has disappeared.
+Dialogue: 0,0:10:15.13,0:10:18.55,Default,,0,0,0,,Cool, man.\NAnd great {\i1}Final Fantasy{\i0} costume.
+Dialogue: 0,0:10:19.13,0:10:20.01,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:10:20.51,0:10:22.43,Default,,0,0,0,,Hey, looks like the virus worked!
+Dialogue: 0,0:10:22.51,0:10:24.47,Default,,0,0,0,,No, it didn't. I was faking it.
+Dialogue: 0,0:10:24.55,0:10:27.59,Default,,0,0,0,,I felt nothing but slight dislike.\NWhat is happening?
+Dialogue: 0,0:10:27.67,0:10:29.00,Default,,0,0,0,,Brett, where'd you go?
+Dialogue: 0,0:10:29.09,0:10:31.55,Default,,0,0,0,,You were totally bonding with Staedtler.
+Dialogue: 0,0:10:32.51,0:10:36.80,Default,,0,0,0,,I'm sorry, Reagan, I can't.\NI still don't have any vibes with him.
+Dialogue: 0,0:10:36.88,0:10:40.01,Default,,0,0,0,,-Yeah, you are failing the vibe check.\N-I should just go.
+Dialogue: 0,0:10:40.09,0:10:43.26,Default,,0,0,0,,What? No. This party\Nwill fizzle without you!
+Dialogue: 0,0:10:43.34,0:10:44.38,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:10:44.46,0:10:45.71,Default,,0,0,0,,Social lubricant.
+Dialogue: 0,0:10:46.80,0:10:50.93,Default,,0,0,0,,You will drink as much of this as you need\Nto save my relationship!
+Dialogue: 0,0:10:52.67,0:10:56.13,Default,,0,0,0,,[microbes] Love you, bro.\NWhat's happening, bro? What's up, bros?
+Dialogue: 0,0:10:56.21,0:11:00.59,Default,,0,0,0,,Get ready to lose your fucking mind\Nover the City of Lights.
+Dialogue: 0,0:11:00.67,0:11:01.96,Default,,0,0,0,,You brought me to Paris?
+Dialogue: 0,0:11:02.05,0:11:05.72,Default,,0,0,0,,As CEO, I have unlimited access\Nto the Cognito shadow lab.
+Dialogue: 0,0:11:05.80,0:11:07.34,Default,,0,0,0,,[coughs] CEO.
+Dialogue: 0,0:11:07.42,0:11:10.05,Default,,0,0,0,,I must say, I'm skeptically intrigued.
+Dialogue: 0,0:11:10.13,0:11:11.96,Default,,0,0,0,,I know you love fancy crap,
+Dialogue: 0,0:11:12.05,0:11:15.59,Default,,0,0,0,,so we got a suite at the Four Seasons\Nand a dinner resy at Le Cinq.
+Dialogue: 0,0:11:15.67,0:11:17.00,Default,,0,0,0,,The night is ours, baby.
+Dialogue: 0,0:11:17.09,0:11:18.97,Default,,0,0,0,,So I guess the new romantic you
+Dialogue: 0,0:11:19.05,0:11:22.13,Default,,0,0,0,,wouldn't mind taking a stroll\Nalong the Champs-Élysées?
+Dialogue: 0,0:11:22.21,0:11:23.75,Default,,0,0,0,,I'd find it magical.
+Dialogue: 0,0:11:23.84,0:11:25.72,Default,,0,0,0,,While reciting poetry.
+Dialogue: 0,0:11:25.80,0:11:29.59,Default,,0,0,0,,[sighs] Poetry? Damn it all!\NThe one thing I didn't bring with me.
+Dialogue: 0,0:11:29.67,0:11:32.05,Default,,0,0,0,,Uh, you want to huck croissants at geese?
+Dialogue: 0,0:11:32.13,0:11:35.46,Default,,0,0,0,,I'm starting to think\Nyou haven't changed at all.
+Dialogue: 0,0:11:35.55,0:11:36.84,Default,,0,0,0,,Uh, no, I have.
+Dialogue: 0,0:11:36.92,0:11:39.50,Default,,0,0,0,,Just give me five. I need to take {\i1}un{\i0} crap.
+Dialogue: 0,0:11:42.67,0:11:46.21,Default,,0,0,0,,Hey, the stars should be twinklier.\NTwinklier! What did I tell you?
+Dialogue: 0,0:11:46.30,0:11:48.59,Default,,0,0,0,,You told me to create the perfect\Nromantic simulation.
+Dialogue: 0,0:11:48.67,0:11:51.17,Default,,0,0,0,,You said you'd do anything\Nto win her back, except make an effort.
+Dialogue: 0,0:11:51.26,0:11:53.64,Default,,0,0,0,,Effort is for people without robots.
+Dialogue: 0,0:11:53.71,0:11:56.09,Default,,0,0,0,,Hey, can you tag in for me for a while?
+Dialogue: 0,0:11:56.17,0:11:58.80,Default,,0,0,0,,-Tag in?\N-Hologram in as me to the date.
+Dialogue: 0,0:11:58.88,0:12:01.13,Default,,0,0,0,,Recite some poetry.\NTamiko will never know.
+Dialogue: 0,0:12:01.21,0:12:03.09,Default,,0,0,0,,But I've never been on a date before.
+Dialogue: 0,0:12:03.17,0:12:06.21,Default,,0,0,0,,You'll be in my body\Nand women find me irresistible.
+Dialogue: 0,0:12:06.30,0:12:07.88,Default,,0,0,0,,I'm gonna go eat a hot dog on the toilet.
+Dialogue: 0,0:12:07.96,0:12:10.25,Default,,0,0,0,,Ping me when she's ready\Nto jump in the sack.
+Dialogue: 0,0:12:10.34,0:12:12.34,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:12:14.59,0:12:17.72,Default,,0,0,0,,Okay, are you drunk enough yet\Nto show my boyfriend a good time?
+Dialogue: 0,0:12:17.80,0:12:19.34,Default,,0,0,0,,[burps] Almost.
+Dialogue: 0,0:12:19.42,0:12:21.50,Default,,0,0,0,,Woo, let's get crazy!
+Dialogue: 0,0:12:21.59,0:12:26.42,Default,,0,0,0,,Come, lad. We're doing lines of Lipitor\Noff my TV Guide! [laughs]
+Dialogue: 0,0:12:27.76,0:12:29.72,Default,,0,0,0,,[microbes] Love you, bro! Hell yeah, bro!
+Dialogue: 0,0:12:29.80,0:12:31.72,Default,,0,0,0,,[upbeat music plays]
+Dialogue: 0,0:12:33.13,0:12:34.63,Default,,0,0,0,,[microbes] Love you, bro!
+Dialogue: 0,0:12:34.71,0:12:36.34,Default,,0,0,0,,[upbeat music continues]
+Dialogue: 0,0:12:37.76,0:12:39.14,Default,,0,0,0,,[microbes] Love you, bro!
+Dialogue: 0,0:12:43.84,0:12:45.63,Default,,0,0,0,,Okay, truth or dare?
+Dialogue: 0,0:12:45.71,0:12:47.75,Default,,0,0,0,,Truth! I currently sleep in a barrel.
+Dialogue: 0,0:12:47.84,0:12:51.84,Default,,0,0,0,,Dare. I dare you all to say one reason\Nwhy Staedtler would love to work here.
+Dialogue: 0,0:12:53.05,0:12:56.63,Default,,0,0,0,,[Myc] Hey, guys.\NIt's not a party without Trojans, right?
+Dialogue: 0,0:12:56.71,0:13:00.38,Default,,0,0,0,,Oh, Myc could probably\Ngive you 300 reasons.
+Dialogue: 0,0:13:00.46,0:13:02.50,Default,,0,0,0,,What's wrong with erasing minds\Nfor the Illuminati?
+Dialogue: 0,0:13:02.59,0:13:06.01,Default,,0,0,0,,[Myc] Whoa, whoa, whoa, whoa, whoa!\NBuddy, you coming after my job?
+Dialogue: 0,0:13:06.09,0:13:08.17,Default,,0,0,0,,Nah, I'm done with mind-erasing.
+Dialogue: 0,0:13:08.26,0:13:10.68,Default,,0,0,0,,It's such an amoral, pointless job.
+Dialogue: 0,0:13:11.55,0:13:12.97,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:13:13.05,0:13:14.05,Default,,0,0,0,,But that's just me.
+Dialogue: 0,0:13:14.13,0:13:16.92,Default,,0,0,0,,Uh, for you, it's totally cool.
+Dialogue: 0,0:13:17.01,0:13:20.26,Default,,0,0,0,,[Myc] Good, 'cause there's only room\Nfor one Myc on this team and--
+Dialogue: 0,0:13:20.34,0:13:21.22,Default,,0,0,0,,Goddamn it!
+Dialogue: 0,0:13:21.30,0:13:22.63,Default,,0,0,0,,Freedom!
+Dialogue: 0,0:13:22.71,0:13:24.21,Default,,0,0,0,,[Myc] That's {\i1}Braveheart{\i0}, you idiot!
+Dialogue: 0,0:13:24.30,0:13:28.05,Default,,0,0,0,,The only way you're associated\Nwith the number 300 is in pounds.
+Dialogue: 0,0:13:28.13,0:13:29.51,Default,,0,0,0,,You calling me fat?
+Dialogue: 0,0:13:29.59,0:13:30.59,Default,,0,0,0,,[Myc] Explicitly.
+Dialogue: 0,0:13:30.67,0:13:33.38,Default,,0,0,0,,I'm starting to think you're insulting me.
+Dialogue: 0,0:13:33.46,0:13:35.29,Default,,0,0,0,,[both grunt]
+Dialogue: 0,0:13:35.38,0:13:37.13,Default,,0,0,0,,[microbes] Love you, bro!
+Dialogue: 0,0:13:38.92,0:13:41.71,Default,,0,0,0,,-[Myc] Hey, how do you feel right now?\N-Friendly.
+Dialogue: 0,0:13:41.80,0:13:44.63,Default,,0,0,0,,Why are we fighting\Nover who's got the best costume
+Dialogue: 0,0:13:44.71,0:13:47.59,Default,,0,0,0,,when it's obviously\Nthis heat-seeking missile?
+Dialogue: 0,0:13:47.67,0:13:49.75,Default,,0,0,0,,[Myc] Hey, you could totally steal my job.
+Dialogue: 0,0:13:49.84,0:13:53.42,Default,,0,0,0,,That'll be our thing. Should we\Ngive each other nicknames? [laughs]
+Dialogue: 0,0:13:53.51,0:13:56.93,Default,,0,0,0,,I have a strange urge\Nnot to assassinate you.
+Dialogue: 0,0:13:57.01,0:14:00.43,Default,,0,0,0,,Have you ever tried a two-and-a-half-some?
+Dialogue: 0,0:14:00.51,0:14:01.84,Default,,0,0,0,,[man] Let's go talk to this guy!
+Dialogue: 0,0:14:01.92,0:14:05.13,Default,,0,0,0,,Whoa, you were right.\NPeople here are really friendly.
+Dialogue: 0,0:14:05.21,0:14:07.34,Default,,0,0,0,,Yeah, friendly.
+Dialogue: 0,0:14:07.42,0:14:08.55,Default,,0,0,0,,[microbes] Love you, bro!
+Dialogue: 0,0:14:08.63,0:14:09.88,Default,,0,0,0,,Give the man some room!
+Dialogue: 0,0:14:09.96,0:14:12.88,Default,,0,0,0,,Don't crowd him\Njust because he has a magnificent penis.
+Dialogue: 0,0:14:13.67,0:14:14.88,Default,,0,0,0,,Oh, no. What's going on?
+Dialogue: 0,0:14:15.38,0:14:17.88,Default,,0,0,0,,I think the disease is somehow spreading.
+Dialogue: 0,0:14:17.96,0:14:19.67,Default,,0,0,0,,You two, what happened?
+Dialogue: 0,0:14:19.76,0:14:21.97,Default,,0,0,0,,I was working in the lab\Nlate one night and--
+Dialogue: 0,0:14:22.05,0:14:25.01,Default,,0,0,0,,We made a virus to make me like\Nyour boyfriend and it's spreading!
+Dialogue: 0,0:14:25.09,0:14:26.09,Default,,0,0,0,,You did what?!
+Dialogue: 0,0:14:26.17,0:14:30.13,Default,,0,0,0,,Fuck! Brett must be asymptomatic\Nbecause he's always at peak friendship,
+Dialogue: 0,0:14:30.21,0:14:32.63,Default,,0,0,0,,but it worked on everybody else!
+Dialogue: 0,0:14:32.71,0:14:34.34,Default,,0,0,0,,[ominous music crescendos]
+Dialogue: 0,0:14:37.92,0:14:39.46,Default,,0,0,0,,[whirring and clanging]
+Dialogue: 0,0:14:39.55,0:14:42.01,Default,,0,0,0,,Huh, wow. It is nice to have legs again.
+Dialogue: 0,0:14:43.17,0:14:46.92,Default,,0,0,0,,Though I see the world in zeros and ones…
+Dialogue: 0,0:14:47.01,0:14:47.97,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:14:48.05,0:14:52.05,Default,,0,0,0,,…my target lock\Nis engaged on your glorious buns.
+Dialogue: 0,0:14:52.13,0:14:53.96,Default,,0,0,0,,-[gasps]\N-I love it.
+Dialogue: 0,0:14:54.05,0:14:57.05,Default,,0,0,0,,Human touch! Is something I am used to.
+Dialogue: 0,0:14:58.01,0:15:01.89,Default,,0,0,0,,Oh, Rand. Grab a napkin\Nbefore I slap you… again.
+Dialogue: 0,0:15:01.96,0:15:05.09,Default,,0,0,0,,Ha ha, anything for you, my, uh, love.
+Dialogue: 0,0:15:05.80,0:15:07.76,Default,,0,0,0,,Blow up the Eiffel Tower.
+Dialogue: 0,0:15:07.84,0:15:10.47,Default,,0,0,0,,-[coughs] What?\N-You do love me, don't you?
+Dialogue: 0,0:15:10.55,0:15:13.51,Default,,0,0,0,,-Yeah, but--\N-And you control the world now, right?
+Dialogue: 0,0:15:13.59,0:15:15.34,Default,,0,0,0,,Yes. Uh…
+Dialogue: 0,0:15:15.42,0:15:19.05,Default,,0,0,0,,I mean, I, uh,\Nwill blow up the Eiffel Tower.
+Dialogue: 0,0:15:20.01,0:15:24.68,Default,,0,0,0,,[laughs] Oh my God.\NI just wanted to see how you'd react.
+Dialogue: 0,0:15:24.76,0:15:27.09,Default,,0,0,0,,You were really gonna do it,\Nweren't you? [laughs]
+Dialogue: 0,0:15:27.17,0:15:29.21,Default,,0,0,0,,[laughs awkwardly]
+Dialogue: 0,0:15:29.30,0:15:31.22,Default,,0,0,0,,You're not like anyone I've ever met.
+Dialogue: 0,0:15:31.30,0:15:33.88,Default,,0,0,0,,You're like a sociopath\Nand a yoga mom put together.
+Dialogue: 0,0:15:33.96,0:15:37.34,Default,,0,0,0,,I literally have no idea\Nwhat you're going to say next.
+Dialogue: 0,0:15:37.42,0:15:38.59,Default,,0,0,0,,Vagina egg.
+Dialogue: 0,0:15:38.67,0:15:40.30,Default,,0,0,0,,See? There it is again!
+Dialogue: 0,0:15:40.38,0:15:42.96,Default,,0,0,0,,You're the only human I can't predict.
+Dialogue: 0,0:15:43.05,0:15:45.68,Default,,0,0,0,,And you're\Nuncharacteristically vulnerable.
+Dialogue: 0,0:15:45.76,0:15:48.84,Default,,0,0,0,,I find it both weak and sexy.
+Dialogue: 0,0:15:48.92,0:15:51.63,Default,,0,0,0,,A sexual advance. I have to get Rand.
+Dialogue: 0,0:15:51.71,0:15:53.96,Default,,0,0,0,,Uh, I mean, get randy.
+Dialogue: 0,0:15:54.05,0:15:56.01,Default,,0,0,0,,[all] Staedtler, Staedtler!
+Dialogue: 0,0:15:56.09,0:15:58.30,Default,,0,0,0,,All right. Hit it, Mothman.
+Dialogue: 0,0:15:58.80,0:16:01.88,Default,,0,0,0,,[all] Staedtler, Staedtler, Staedtler!
+Dialogue: 0,0:16:01.96,0:16:03.59,Default,,0,0,0,,Staedtler! Yeah!
+Dialogue: 0,0:16:03.67,0:16:04.59,Default,,0,0,0,,What should we do?
+Dialogue: 0,0:16:04.67,0:16:06.55,Default,,0,0,0,,-Hm.\N-It's Uncle Moneybags' turn!
+Dialogue: 0,0:16:06.63,0:16:09.26,Default,,0,0,0,,-Dolla, dolla bills, yo!\N-[Gigi growls]
+Dialogue: 0,0:16:09.34,0:16:10.67,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:16:10.76,0:16:11.93,Default,,0,0,0,,Back off, he's mine!
+Dialogue: 0,0:16:12.01,0:16:13.68,Default,,0,0,0,,We got to lock this thing down now.
+Dialogue: 0,0:16:13.76,0:16:16.93,Default,,0,0,0,,Andre, find an antidote.\NBrett, keep a lid on things.
+Dialogue: 0,0:16:18.38,0:16:20.17,Default,,0,0,0,,Oh, hey. Uh, okay.
+Dialogue: 0,0:16:22.09,0:16:24.38,Default,,0,0,0,,-[Ron] Where are we going?\N-I want to show you my lab.
+Dialogue: 0,0:16:24.46,0:16:28.25,Default,,0,0,0,,-But the party was just getting fun.\N-Know what else everyone thinks is fun?
+Dialogue: 0,0:16:28.34,0:16:30.05,Default,,0,0,0,,Looking at computer code!
+Dialogue: 0,0:16:30.13,0:16:31.01,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:16:32.51,0:16:35.84,Default,,0,0,0,,I wonder how that glorified paint can\Nis doing on my date. [laughs]
+Dialogue: 0,0:16:35.92,0:16:37.34,Default,,0,0,0,,I bet she's eating him alive.
+Dialogue: 0,0:16:37.42,0:16:39.00,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:16:40.21,0:16:41.34,Default,,0,0,0,,[bell tolls]
+Dialogue: 0,0:16:41.42,0:16:42.84,Default,,0,0,0,,You robot bastard!
+Dialogue: 0,0:16:43.46,0:16:45.59,Default,,0,0,0,,Shit! Oh, fuck!
+Dialogue: 0,0:16:45.67,0:16:47.50,Default,,0,0,0,,-[woman] Where's Staedtler?\N-[man] Staedtler.
+Dialogue: 0,0:16:47.59,0:16:51.13,Default,,0,0,0,,Excuse me, fellas. If I could just grab\Na quick blood sample.
+Dialogue: 0,0:16:51.21,0:16:53.42,Default,,0,0,0,,-[Andre] Agh!\N-[Myc] We saw you talking to Staedtler.
+Dialogue: 0,0:16:53.51,0:16:56.30,Default,,0,0,0,,Give us friend times\Nor we cause the end times!
+Dialogue: 0,0:16:56.38,0:16:58.92,Default,,0,0,0,,[Myc] Let's find him.\NWhy are the blast doors down?
+Dialogue: 0,0:17:00.71,0:17:04.00,Default,,0,0,0,,Dear God. They're like the raptors\Nin {\i1}Jurassic Park. {\i0}
+Dialogue: 0,0:17:04.09,0:17:06.17,Default,,0,0,0,,They've figured out how to open doors!
+Dialogue: 0,0:17:06.26,0:17:09.18,Default,,0,0,0,,Shit! We didn't account\Nfor their opposable thumbs!
+Dialogue: 0,0:17:09.26,0:17:11.05,Default,,0,0,0,,[man] Staedtler!
+Dialogue: 0,0:17:11.13,0:17:14.80,Default,,0,0,0,,So this is my lab where all the cool\Nrobotic stuff happens.
+Dialogue: 0,0:17:14.88,0:17:17.84,Default,,0,0,0,,-Maybe I could find you an opening here.\N-[Reag0n] Hello, Reagan.
+Dialogue: 0,0:17:17.92,0:17:19.75,Default,,0,0,0,,That's my AI assistant, Reag0n.
+Dialogue: 0,0:17:19.84,0:17:22.17,Default,,0,0,0,,Reag0n, meet my boyfriend, Ron Staedtler.
+Dialogue: 0,0:17:22.26,0:17:24.47,Default,,0,0,0,,[Reag0n] Ah, a romantic interest.
+Dialogue: 0,0:17:24.55,0:17:28.18,Default,,0,0,0,,Would you like to build a Staedtler bot\Nto practice making out with?
+Dialogue: 0,0:17:28.26,0:17:29.76,Default,,0,0,0,,-What?\N-[laughs awkwardly]
+Dialogue: 0,0:17:29.84,0:17:31.30,Default,,0,0,0,,No. Why would I do that?
+Dialogue: 0,0:17:31.38,0:17:33.26,Default,,0,0,0,,[Reag0n] It's your standard protocol.
+Dialogue: 0,0:17:33.34,0:17:34.84,Default,,0,0,0,,Remember RyanBot?
+Dialogue: 0,0:17:34.92,0:17:36.21,Default,,0,0,0,,[laughs awkwardly]
+Dialogue: 0,0:17:36.30,0:17:38.01,Default,,0,0,0,,[Reag0n] Commencing construction.
+Dialogue: 0,0:17:39.17,0:17:42.59,Default,,0,0,0,,-Reagan, am I alive?\N-Stop making the robot!
+Dialogue: 0,0:17:42.67,0:17:44.25,Default,,0,0,0,,[Reag0n] Halting construction.
+Dialogue: 0,0:17:44.34,0:17:49.22,Default,,0,0,0,,Yeah, I'm not sure robotics is for me,\Nbut I'm still open to working here.
+Dialogue: 0,0:17:49.30,0:17:51.47,Default,,0,0,0,,Do you want\Nto officially sign your contract?
+Dialogue: 0,0:17:52.13,0:17:54.17,Default,,0,0,0,,Later. Let's get back to the party.
+Dialogue: 0,0:17:54.26,0:17:56.39,Default,,0,0,0,,Glenn said he's gonna show me\Nhow to drive a tank.
+Dialogue: 0,0:17:56.46,0:17:58.71,Default,,0,0,0,,[groans] Wait.\NWhat about doing it on my desk?
+Dialogue: 0,0:17:58.80,0:18:00.59,Default,,0,0,0,,We could do it all the time\Nwhen you work here.
+Dialogue: 0,0:18:00.67,0:18:02.59,Default,,0,0,0,,Nothing mixes better than sex and work.
+Dialogue: 0,0:18:02.67,0:18:04.59,Default,,0,0,0,,[Reag0n] Terminating StaedtlerBot.
+Dialogue: 0,0:18:04.67,0:18:06.63,Default,,0,0,0,,[StaedtlerBot screams]
+Dialogue: 0,0:18:06.71,0:18:09.46,Default,,0,0,0,,It hurts! [screams]
+Dialogue: 0,0:18:09.55,0:18:10.59,Default,,0,0,0,,Maybe later.
+Dialogue: 0,0:18:10.67,0:18:12.42,Default,,0,0,0,,W-W-Wait. We can't go back!
+Dialogue: 0,0:18:12.51,0:18:13.97,Default,,0,0,0,,Why are you acting so weird?
+Dialogue: 0,0:18:14.84,0:18:19.17,Default,,0,0,0,,-[Reagan] Andre?\N-Staedtler! Let's start a band!
+Dialogue: 0,0:18:19.26,0:18:20.59,Default,,0,0,0,,[partygoers] Join us.
+Dialogue: 0,0:18:20.67,0:18:23.67,Default,,0,0,0,,Everything is not okay. Run!
+Dialogue: 0,0:18:24.55,0:18:27.63,Default,,0,0,0,,Wait, you guys gave everyone a virus\Nto make them like me?
+Dialogue: 0,0:18:27.71,0:18:29.25,Default,,0,0,0,,Am I that unlikable?
+Dialogue: 0,0:18:29.34,0:18:30.51,Default,,0,0,0,,[partygoers] Staedtler.
+Dialogue: 0,0:18:30.59,0:18:34.05,Default,,0,0,0,,Focus on the positive.\NIt did work insanely well. Agh!
+Dialogue: 0,0:18:34.13,0:18:35.26,Default,,0,0,0,,Let's make out!
+Dialogue: 0,0:18:35.34,0:18:38.34,Default,,0,0,0,,Not in a weird way. Just guys vibin'.
+Dialogue: 0,0:18:38.42,0:18:42.34,Default,,0,0,0,,I know this all looks bad, but trust me,\NCognito is a great place to work.
+Dialogue: 0,0:18:42.42,0:18:44.63,Default,,0,0,0,,What if we unleash\Nthese Hitler clones on them?
+Dialogue: 0,0:18:44.71,0:18:46.34,Default,,0,0,0,,Like {\i1}Hitler{\i0} Hitler?
+Dialogue: 0,0:18:46.42,0:18:48.67,Default,,0,0,0,,Look, we're all scientists here.
+Dialogue: 0,0:18:48.76,0:18:51.01,Default,,0,0,0,,I mean, everyone's cloned a few Hitlers.
+Dialogue: 0,0:18:51.09,0:18:52.05,Default,,0,0,0,,{\i1}Sieg Heil!{\i0}
+Dialogue: 0,0:18:52.13,0:18:54.76,Default,,0,0,0,,How many Hitlers does an office need?
+Dialogue: 0,0:18:54.84,0:18:56.51,Default,,0,0,0,,Or we could develop a gene therapy--
+Dialogue: 0,0:18:59.42,0:19:01.42,Default,,0,0,0,,Did you say baby organs?
+Dialogue: 0,0:19:01.51,0:19:02.68,Default,,0,0,0,,Brett, stop helping!
+Dialogue: 0,0:19:02.76,0:19:04.55,Default,,0,0,0,,[partygoers] Staedtler!
+Dialogue: 0,0:19:04.63,0:19:06.92,Default,,0,0,0,,What kind of place is this?
+Dialogue: 0,0:19:07.01,0:19:08.22,Default,,0,0,0,,[partygoers] Staedtler!
+Dialogue: 0,0:19:08.30,0:19:09.59,Default,,0,0,0,,Staedtler!
+Dialogue: 0,0:19:10.21,0:19:11.88,Default,,0,0,0,,Come play with me, Staedtler.
+Dialogue: 0,0:19:11.96,0:19:13.29,Default,,0,0,0,,Just nine rounds.
+Dialogue: 0,0:19:13.38,0:19:17.51,Default,,0,0,0,,I feel like we have the same interests.\NWant to start a podcast?
+Dialogue: 0,0:19:17.59,0:19:18.88,Default,,0,0,0,,Hm, maybe.
+Dialogue: 0,0:19:18.96,0:19:22.96,Default,,0,0,0,,No! This is like a siren song\Nfor straight white men.
+Dialogue: 0,0:19:23.05,0:19:24.22,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:19:26.71,0:19:28.54,Default,,0,0,0,,[woman] Staedtler, join us.
+Dialogue: 0,0:19:28.63,0:19:30.26,Default,,0,0,0,,[man 1] I want to help you move!
+Dialogue: 0,0:19:30.34,0:19:33.34,Default,,0,0,0,,[man 2] Staedtler,\Nwhy is your Instagram private?
+Dialogue: 0,0:19:33.42,0:19:35.67,Default,,0,0,0,,-[woman] Staedtler!\N-[man 1] Staedtler!
+Dialogue: 0,0:19:36.26,0:19:38.55,Default,,0,0,0,,Okay, so Andre used your DNA\Nto make the virus,
+Dialogue: 0,0:19:38.63,0:19:41.84,Default,,0,0,0,,so maybe if we use the DNA\Nof someone who doesn't like you
+Dialogue: 0,0:19:41.92,0:19:43.92,Default,,0,0,0,,then we can reverse engineer an antidote.
+Dialogue: 0,0:19:44.01,0:19:46.26,Default,,0,0,0,,Brett! You don't like Staedtler.\NGive me your arm.
+Dialogue: 0,0:19:46.34,0:19:50.67,Default,,0,0,0,,What? [laughs awkwardly]\NNo, no, I totally dig you, Staedtler.
+Dialogue: 0,0:19:50.76,0:19:52.72,Default,,0,0,0,,It's okay, Brett.\NYou don't have to like me.
+Dialogue: 0,0:19:52.80,0:19:55.34,Default,,0,0,0,,We both care about Reagan\Nand that's enough.
+Dialogue: 0,0:19:55.42,0:19:59.17,Default,,0,0,0,,Wait. So you're saying it's okay\Nto not like you?
+Dialogue: 0,0:19:59.26,0:20:01.34,Default,,0,0,0,,-No one's ever said that to me before.\N-Brett?
+Dialogue: 0,0:20:01.42,0:20:03.13,Default,,0,0,0,,Such radical empathy!
+Dialogue: 0,0:20:03.21,0:20:04.84,Default,,0,0,0,,-No, no, no, no, no.\N-I…
+Dialogue: 0,0:20:04.92,0:20:05.96,Default,,0,0,0,,Fight it, Brett.
+Dialogue: 0,0:20:06.05,0:20:08.59,Default,,0,0,0,,I finally like you now! Bring it in.
+Dialogue: 0,0:20:08.67,0:20:12.96,Default,,0,0,0,,That's really fucking sweet,\Nbut now your DNA is useless!
+Dialogue: 0,0:20:13.51,0:20:16.34,Default,,0,0,0,,-[partygoers] Staedtler!\N-Staedtler, take off your clothes!
+Dialogue: 0,0:20:16.42,0:20:19.55,Default,,0,0,0,,Okay. How many people\Ndid you tell about my, you know?
+Dialogue: 0,0:20:19.63,0:20:21.42,Default,,0,0,0,,I have a plan. Just do it!
+Dialogue: 0,0:20:21.51,0:20:24.47,Default,,0,0,0,,I'll pretend to be you. I'll hold them off\Nlong enough for you to escape.
+Dialogue: 0,0:20:24.55,0:20:25.80,Default,,0,0,0,,Brett, that's insane.
+Dialogue: 0,0:20:25.88,0:20:28.05,Default,,0,0,0,,Who would be that suicidally friendly?
+Dialogue: 0,0:20:28.13,0:20:29.17,Default,,0,0,0,,Brett would.
+Dialogue: 0,0:20:29.88,0:20:32.21,Default,,0,0,0,,I… I actually like you too, Brett.
+Dialogue: 0,0:20:32.30,0:20:33.72,Default,,0,0,0,,-Sincerely.\N-Sincerely.
+Dialogue: 0,0:20:34.42,0:20:36.09,Default,,0,0,0,,-Staedtler!\N-Go!
+Dialogue: 0,0:20:36.17,0:20:37.30,Default,,0,0,0,,[man] Staedtler!
+Dialogue: 0,0:20:37.38,0:20:39.34,Default,,0,0,0,,Hey, it's me, Staedtler!
+Dialogue: 0,0:20:39.42,0:20:40.34,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:41.67,0:20:43.80,Default,,0,0,0,,Attack me with your wrong love.
+Dialogue: 0,0:20:43.88,0:20:47.01,Default,,0,0,0,,[grunts] Ow. Ow. Ow, ow. Ow!
+Dialogue: 0,0:20:49.55,0:20:52.34,Default,,0,0,0,,You know, Tamiko?\NI've been in a cage for so long.
+Dialogue: 0,0:20:52.96,0:20:54.59,Default,,0,0,0,,Uh, emotionally.
+Dialogue: 0,0:20:54.67,0:20:57.92,Default,,0,0,0,,But tonight is the first time\NI've ever felt free.
+Dialogue: 0,0:20:58.01,0:21:00.64,Default,,0,0,0,,You sound nothing like the man I divorced.
+Dialogue: 0,0:21:00.71,0:21:03.92,Default,,0,0,0,,For one thing,\Nyou're not holding in bong smoke.
+Dialogue: 0,0:21:04.01,0:21:05.55,Default,,0,0,0,,There's something I must tell you.
+Dialogue: 0,0:21:06.13,0:21:08.01,Default,,0,0,0,,You're about to fuck a machine!
+Dialogue: 0,0:21:08.09,0:21:09.30,Default,,0,0,0,,God, I hope so.
+Dialogue: 0,0:21:12.80,0:21:16.26,Default,,0,0,0,,I asked this two-faced bag of bolts\Nto trick you into banging me,
+Dialogue: 0,0:21:16.34,0:21:17.38,Default,,0,0,0,,and he betrayed me.
+Dialogue: 0,0:21:17.46,0:21:21.46,Default,,0,0,0,,This entire thing wasn't real?\NParis? Your poetry?
+Dialogue: 0,0:21:21.55,0:21:23.51,Default,,0,0,0,,But it was real, Tamiko.
+Dialogue: 0,0:21:23.59,0:21:24.88,Default,,0,0,0,,I've fallen for you,
+Dialogue: 0,0:21:24.96,0:21:28.42,Default,,0,0,0,,and my facial recognition software\Ntells me you feel this too!
+Dialogue: 0,0:21:29.05,0:21:31.55,Default,,0,0,0,,-Oh.\N-Time to force quit, asshole.
+Dialogue: 0,0:21:31.63,0:21:33.13,Default,,0,0,0,,Bring it, blood sack!
+Dialogue: 0,0:21:33.21,0:21:35.00,Default,,0,0,0,,She deserves better than you!
+Dialogue: 0,0:21:35.09,0:21:39.30,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:21:40.26,0:21:41.34,Default,,0,0,0,,[laughs maniacally]
+Dialogue: 0,0:21:41.42,0:21:44.88,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:21:44.96,0:21:47.17,Default,,0,0,0,,I'm not not into this.
+Dialogue: 0,0:21:47.84,0:21:49.05,Default,,0,0,0,,[punching continues]
+Dialogue: 0,0:21:49.71,0:21:51.38,Default,,0,0,0,,[partygoers] Staedtler!
+Dialogue: 0,0:21:51.46,0:21:53.34,Default,,0,0,0,,Think, Reagan, think!
+Dialogue: 0,0:21:53.42,0:21:55.17,Default,,0,0,0,,-What?\N-Um, nothing.
+Dialogue: 0,0:21:55.26,0:21:56.72,Default,,0,0,0,,No, I know that look.
+Dialogue: 0,0:21:56.80,0:21:59.63,Default,,0,0,0,,That's the "I have an idea\Nbut I don't want to say it" look.
+Dialogue: 0,0:21:59.71,0:22:02.17,Default,,0,0,0,,Like the time\Nyou wanted to use Cheetos as croutons.
+Dialogue: 0,0:22:02.26,0:22:03.39,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:22:04.01,0:22:06.97,Default,,0,0,0,,Well, the thing is\Nthey can't be infatuated with you
+Dialogue: 0,0:22:07.05,0:22:08.63,Default,,0,0,0,,if they can't remember you.
+Dialogue: 0,0:22:08.71,0:22:12.67,Default,,0,0,0,,Of course. Erase their minds.\NIt's what I'm good at.
+Dialogue: 0,0:22:12.76,0:22:14.43,Default,,0,0,0,,The whole point of you working here
+Dialogue: 0,0:22:14.51,0:22:17.47,Default,,0,0,0,,was so you didn't have to\Nerase people's memories anymore.
+Dialogue: 0,0:22:17.55,0:22:19.13,Default,,0,0,0,,What other choice do we have?
+Dialogue: 0,0:22:19.21,0:22:21.59,Default,,0,0,0,,We need to amplify\Nthe gun's signal somehow.
+Dialogue: 0,0:22:21.67,0:22:24.05,Default,,0,0,0,,Can we hotwire it\Ninto the building's lighting system?
+Dialogue: 0,0:22:24.13,0:22:26.59,Default,,0,0,0,,[sighs] Yes, with this.
+Dialogue: 0,0:22:26.67,0:22:29.59,Default,,0,0,0,,It was a gift for you\Nto celebrate you signing the contract.
+Dialogue: 0,0:22:31.55,0:22:33.26,Default,,0,0,0,,[banging on door]
+Dialogue: 0,0:22:39.34,0:22:41.76,Default,,0,0,0,,-[man] Staedtler!\N-Pull the trigger on my mark.
+Dialogue: 0,0:22:41.84,0:22:43.22,Default,,0,0,0,,Staedtler!
+Dialogue: 0,0:22:43.30,0:22:45.38,Default,,0,0,0,,-Three.\N-[woman] Staedtler!
+Dialogue: 0,0:22:45.46,0:22:47.38,Default,,0,0,0,,-Two.\N-Staedtler!
+Dialogue: 0,0:22:47.46,0:22:48.34,Default,,0,0,0,,One.
+Dialogue: 0,0:22:49.26,0:22:51.34,Default,,0,0,0,,-Staedtler!\N-Now!
+Dialogue: 0,0:22:52.21,0:22:55.75,Default,,0,0,0,,[partygoers in slow motion]\NStaedtler! Staedtler!
+Dialogue: 0,0:22:56.38,0:22:57.26,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:22:57.34,0:22:58.22,Default,,0,0,0,,[man] Huh?
+Dialogue: 0,0:23:03.46,0:23:05.54,Default,,0,0,0,,-[power fades]\N-[gasps]
+Dialogue: 0,0:23:06.51,0:23:08.14,Default,,0,0,0,,Uh, who are you?
+Dialogue: 0,0:23:08.21,0:23:10.92,Default,,0,0,0,,[Myc] And why is my tentacle on your butt?
+Dialogue: 0,0:23:11.01,0:23:13.14,Default,,0,0,0,,Guys, this is my boyfriend, Staedtler.
+Dialogue: 0,0:23:13.21,0:23:14.46,Default,,0,0,0,,Nice to meet you all.
+Dialogue: 0,0:23:14.55,0:23:16.26,Default,,0,0,0,,-Hi. Nice to meet you.\N-Hello.
+Dialogue: 0,0:23:16.34,0:23:19.22,Default,,0,0,0,,-You probably wanna get back to the party.\N-The party?
+Dialogue: 0,0:23:19.30,0:23:20.93,Default,,0,0,0,,The Halloween party, in the atrium?
+Dialogue: 0,0:23:21.01,0:23:22.72,Default,,0,0,0,,-[man] Okay.\N-[woman] Okay.
+Dialogue: 0,0:23:22.80,0:23:23.63,Default,,0,0,0,,Hold on!
+Dialogue: 0,0:23:23.71,0:23:26.38,Default,,0,0,0,,Uh, remember how you guys\Ndid a group costume?
+Dialogue: 0,0:23:26.46,0:23:28.09,Default,,0,0,0,,-Huh. Sure.\N-[Myc] All right.
+Dialogue: 0,0:23:29.71,0:23:31.42,Default,,0,0,0,,See, we do work well together.
+Dialogue: 0,0:23:32.42,0:23:35.80,Default,,0,0,0,,Look, I've been thinking.\NOur work is the problem.
+Dialogue: 0,0:23:35.88,0:23:38.84,Default,,0,0,0,,Illuminati, Cognito, no matter what we do,
+Dialogue: 0,0:23:38.92,0:23:42.59,Default,,0,0,0,,the shadow government is always\Ngonna put a strain on our relationship.
+Dialogue: 0,0:23:42.67,0:23:46.30,Default,,0,0,0,,We'll figure out how to balance our lives\Nand jobs eventually.
+Dialogue: 0,0:23:46.38,0:23:47.21,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:23:47.30,0:23:50.34,Default,,0,0,0,,-You fucking Erector Set! Fuck you!\N-You never appreciated her.
+Dialogue: 0,0:23:50.42,0:23:52.84,Default,,0,0,0,,I'm a better Rand than you'll ever be.
+Dialogue: 0,0:23:52.92,0:23:57.75,Default,,0,0,0,,Stop. Why would I think after 35 years\Nof marriage you would ever change?
+Dialogue: 0,0:23:57.84,0:24:01.92,Default,,0,0,0,,There is no way I am ever\Ngetting back together with you.
+Dialogue: 0,0:24:02.01,0:24:02.97,Default,,0,0,0,,Free advice?
+Dialogue: 0,0:24:03.05,0:24:06.72,Default,,0,0,0,,Everyone who works at this place\Neither starts insane or goes insane.
+Dialogue: 0,0:24:06.80,0:24:08.43,Default,,0,0,0,,Get out while you still can.
+Dialogue: 0,0:24:09.71,0:24:12.71,Default,,0,0,0,,Did you hear that?\NThey made it work for 35 years.
+Dialogue: 0,0:24:12.80,0:24:16.38,Default,,0,0,0,,I should probably go.\NI have to clear my head and think.
+Dialogue: 0,0:24:16.46,0:24:18.59,Default,,0,0,0,,About the job? Or about us?
+Dialogue: 0,0:24:19.63,0:24:20.92,Default,,0,0,0,,Just… Uh…
+Dialogue: 0,0:24:21.67,0:24:22.50,Default,,0,0,0,,Just think.
+Dialogue: 0,0:24:25.42,0:24:27.80,Default,,0,0,0,,[exhales] So when is Staedtler starting?
+Dialogue: 0,0:24:27.88,0:24:30.30,Default,,0,0,0,,I really like that guy.\NDid he say anything about me?
+Dialogue: 0,0:24:30.38,0:24:31.34,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:24:32.30,0:24:33.93,Default,,0,0,0,,We'll always have Holo-Paris.
+Dialogue: 0,0:24:34.01,0:24:37.14,Default,,0,0,0,,Whatever, tinman.\NThis is just a temporary setback.
+Dialogue: 0,0:24:37.21,0:24:39.42,Default,,0,0,0,,As long as I'm head of Cognito,
+Dialogue: 0,0:24:39.51,0:24:42.80,Default,,0,0,0,,there will always be another way\Nto win her back.
+Dialogue: 0,0:24:43.46,0:24:47.84,Default,,0,0,0,,{\i1}Rand Ridley, report to the{\i0}\N{\i1}Holo-conference line immediately. {\i0}
+Dialogue: 0,0:24:47.92,0:24:49.75,Default,,0,0,0,,{\i1}The Robes wish to discuss{\i0}
+Dialogue: 0,0:24:49.84,0:24:53.38,Default,,0,0,0,,{\i1}your performance as head of Cognito. {\i0}
+Dialogue: 0,0:24:53.46,0:24:55.63,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:24:56.76,0:24:58.89,Default,,0,0,0,,Shall I log you into Monster. com?
+Dialogue: 0,0:24:58.96,0:24:59.88,Default,,0,0,0,,[bell tolls]
+Dialogue: 0,0:24:59.96,0:25:01.88,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:25:27.21,0:25:30.88,Default,,0,0,0,,Subtitle translation by:
